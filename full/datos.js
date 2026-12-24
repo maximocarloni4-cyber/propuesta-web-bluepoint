@@ -6,6 +6,23 @@ window.NEG={
  "tel": "0341157499054",
  "pre": "prenda-",
  "unico": 0,
+ "mano": {
+  "act": [
+   [
+    "#todo",
+    ".to"
+   ],
+   [
+    ".fi .cta[data-sumar]",
+    ".pz"
+   ]
+  ],
+  "ped": [
+   ".tie,.tira",
+   "#bolsa",
+   "Ver la bolsa"
+  ]
+ },
  "sumado": "a la bolsa",
  "items": [
   {
