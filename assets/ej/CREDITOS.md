@@ -27,3 +27,4 @@ Son de Unsplash (licencia gratuita, https://unsplash.com/license). Se reemplazan
 - conjunto-0.webp: https://images.unsplash.com/photo-1518310383802-640c2de311b2
 - top-1.webp: https://images.unsplash.com/photo-1518459031867-a89b944bffe4
 - conjunto-2.webp: https://images.unsplash.com/photo-1534438327276-14e5300c3a48
+- calza-1.webp: https://images.unsplash.com/photo-1538805060514-97d9cc17730c

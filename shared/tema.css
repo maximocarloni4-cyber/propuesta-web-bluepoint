@@ -1,9 +1,9 @@
 /* Bluepoint Sportwear: colores y letras. Cambiá acá y cambia toda la web */
 :root{
-  --paper:#F7F8FC; --paper2:#E9ECF7; --field:#FFFFFF;
-  --ink:#2B1E1C; --soft:#4E4240; --muted:#6A5F5D;
-  --line:#D5D8E6; --edge:#8A8798;
-  --accent:#2440E0; --accent2:#1A2FB0; --on:#FFFFFF; --accent-t:#2440E0;
-  --disp:'Unbounded',Georgia,serif; --sans:'Figtree',system-ui,sans-serif;
-  --dw:500; --ds:0.74; --ds3:0.76; --ls:-.03em; --r:18px; --rb:999px;
+  --paper:#FFFFFF; --paper2:#E4F5FD; --field:#FFFFFF;
+  --ink:#0A0A0A; --soft:#333B40; --muted:#566067;
+  --line:#C9E4F0; --edge:#73858F;
+  --accent:#0A0A0A; --accent2:#0E73B8; --on:#FFFFFF; --accent-t:#0B659F;
+  --disp:'Lexend',Georgia,serif; --sans:'Lexend',system-ui,sans-serif;
+  --dw:900; --ds:0.92; --ds3:0.92; --ls:-.05em; --r:18px; --rb:999px;
 }
